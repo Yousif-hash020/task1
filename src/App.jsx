@@ -4,8 +4,7 @@ import Clients from "./Components/Clients";
 import Footer from "./Components/Footer";
 import Hero from "./Components/Hero";
 import Navbar from "./Components/Navbar";
-import Newssettler from "./Components/Getdemo";
-import Sitefootersection from "./Components/SiteFooterSection";
+import Sitefootersection from "./Components/Sitefootersection";
 import Webinfo from "./Components/Webinfo";
 import Getdemo from "./Components/Getdemo";
 

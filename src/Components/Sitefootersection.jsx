@@ -1,6 +1,6 @@
 import React from 'react';
 
-const SiteFooterSection = () => {
+const Sitefootersection = () => {
     const logos = [
         '/src/assets/images/Logo (1).png',
         '/src/assets/images/Logo (2).png',
@@ -71,4 +71,4 @@ const SiteFooterSection = () => {
     );
 };
 
-export default SiteFooterSection;
+export default Sitefootersection;
