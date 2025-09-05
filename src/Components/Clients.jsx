@@ -15,37 +15,37 @@ function Clients() {
                     <div className="flex flex-wrap justify-center gap-4 sm:gap-8 md:gap-12 lg:gap-16 mb-6">
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 rounded-md object-contain"
-                            src="./src/assets/images/Logo (1).png"
+                            src="/images/Logo (1).png"
                             alt="Client Logo 1"
                         />
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 rounded-md object-contain"
-                            src="./src/assets/images/Logo (2).png"
+                            src="/images/Logo (2).png"
                             alt="Client Logo 2"
                         />
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 rounded-md object-contain"
-                            src="./src/assets/images/Logo (3).png"
+                            src="/images/Logo (3).png"
                             alt="Client Logo 3"
                         />
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 rounded-md object-contain"
-                            src="./src/assets/images/Logo (4).png"
+                            src="/images/Logo (4).png"
                             alt="Client Logo 4"
                         />
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 rounded-md object-contain"
-                            src="./src/assets/images/Logo (5).png"
+                            src="/images/Logo (5).png"
                             alt="Client Logo 5"
                         />
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 rounded-md object-contain"
-                            src="./src/assets/images/Logo (6).png"
+                            src="/images/Logo (6).png"
                             alt="Client Logo 6"
                         />
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 rounded-md object-contain"
-                            src="./src/assets/images/Logo (7).png"
+                            src="/images/Logo (7).png"
                             alt="Client Logo 7"
                         />
                     </div>
@@ -69,7 +69,7 @@ function Clients() {
                     <div className=" h-[182px] w-[208px] p-6 flex flex-col justify-center items-center rounded-lg shadow-[0px_1.39px_2.78px_rgba(171,190,209,0.2)]">
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 mb-2"
-                            src="./src/assets/Icons/icon (3).png"
+                            src="/Icons/icon (3).png"
                             alt="Membership Icon"
                         />
                         <h3 className="font-semibold text-[19.5px] sm:text-[19.5px] leading-[25px] text-center">
@@ -83,7 +83,7 @@ function Clients() {
                     <div className=" h-[182px] w-[208px] p-6 m-10 flex flex-col justify-center items-center rounded-lg shadow-[0px_1.39px_2.78px_rgba(171,190,209,0.2)]">
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 mb-2"
-                            src="./src/assets/Icons/icon.png"
+                            src="/Icons/icon.png"
                             alt="Membership Icon"
                         />
                         <h3 className="font-semibold text-[19.5px] sm:text-[19.5px] leading-[25px] text-center">
@@ -97,7 +97,7 @@ function Clients() {
                     <div className=" h-[182px] w-[208px] p-6 flex flex-col justify-center items-center rounded-lg shadow-[0px_1.39px_2.78px_rgba(171,190,209,0.2)]">
                         <img
                             className="w-8 h-8 sm:w-10 sm:h-10 mb-2"
-                            src="./src/assets/Icons/icon (2).png"
+                            src="/Icons/icon (2).png"
                             alt="Membership Icon"
                         />
                         <h3 className="font-semibold text-[19.5px] sm:text-[19.5px] leading-[25px] text-center">
@@ -114,7 +114,7 @@ function Clients() {
                     <div className="w-full lg:w-1/2 flex justify-center lg:justify-start">
                         <img
                             className="w-full max-w-xs sm:max-w-sm md:max-w-md object-contain lg:ml-55"
-                            src="./src/assets/images/Frame 35.png"
+                            src="/images/Frame 35.png"
                             alt="Pixelgrade Illustration"
                         />
                     </div>

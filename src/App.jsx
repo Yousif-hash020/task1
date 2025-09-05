@@ -45,15 +45,15 @@ const App = () => {
       {/* Cards Row */}
       <div className="flex flex-wrap justify-center gap-12">
         <Card 
-          src="./src/assets/images/image 18.png" 
+          src="images/image18.png" 
           paragrhph="Creating Streamlined Safeguarding Processes with OneRen" 
         />
         <Card 
-          src="./src/assets/images/image 19.png" 
+          src="/images/image19.png" 
           paragrhph="Simplifying Membership Management for Local Clubs" 
         />
         <Card 
-          src="./src/assets/images/image 20.png" 
+          src="/images/image20.png" 
           paragrhph="Boosting Engagement with Easy Event Bookings" 
         />
       </div>

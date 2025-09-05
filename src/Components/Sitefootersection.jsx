@@ -2,12 +2,12 @@ import React from 'react';
 
 const Sitefootersection = () => {
     const logos = [
-        '/src/assets/images/Logo (1).png',
-        '/src/assets/images/Logo (2).png',
-        '/src/assets/images/Logo (3).png',
-        '/src/assets/images/Logo (4).png',
-        '/src/assets/images/Logo (5).png',
-        '/src/assets/images/Logo (6).png',
+        '/images/Logo (1).png',
+        '/images/Logo (2).png',
+        '/images/Logo (3).png',
+        '/images/Logo (4).png',
+        '/images/Logo (5).png',
+        '/images/Logo (6).png',
     ];
 
     return (
@@ -16,7 +16,7 @@ const Sitefootersection = () => {
                 <div className="max-w-7xl  flex flex-col md:flex-row items-center justify-between gap-6">
                     <div className="w-full md:w-1/2 mb-6 md:mb-0 flex justify-center">
                         <img
-                            src="./src/assets/images/pana.jpg"
+                            src="/images/pana.jpg"
                             alt="Footer illustration"
                             className="w-[308px] h-[302px] ml-70 max-md:ml-0"
                         />
@@ -39,7 +39,7 @@ const Sitefootersection = () => {
             <div className="flex flex-col md:flex-row justify-center items-center bg-[#F5F7FA] py-8 px-4 sm:px-6">
                 <div className="flex-shrink-0 mb-6 md:mb-0 md:mr-8">
                     <img
-                        src="./src/assets/images/image 9.png"
+                        src="/images/image 9.png"
                         alt="Customer testimonial illustration"
                         className="w-[226px] h-[226px]"
                     />

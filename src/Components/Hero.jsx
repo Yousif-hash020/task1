@@ -24,7 +24,7 @@ function Hero() {
     
         <div className="w-[200px] sm:w-[240px] md:w-[272.16px] h-auto ml-35 max-sm:ml-10 sm:mr-6">
   <img
-    src="./src/assets/images/Illustration.png"
+    src="/images/Illustration.png"
     alt="Illustration"
     className="w-full h-auto object-contain opacity-100"
   />

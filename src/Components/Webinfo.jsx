@@ -17,7 +17,7 @@ function Webinfo() {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-8 mt-4 sm:mt-0 max-sm:ml-42">
                         <div className="flex items-start space-x-3">
-                            <img src="./src/assets/Icons/Icon(8).png" alt="Icon 1" className="w-6 sm:w-[32px] mt-2" />
+                            <img src="/Icons/Icon(8).png" alt="Icon 1" className="w-6 sm:w-[32px] mt-2" />
                             <div>
                                 <p className="text-base sm:text-[19.49px] leading-5 sm:leading-[25px] font-bold">2,245,341</p>
                                 <p className="text-xs sm:text-[11px] leading-4 sm:leading-[16px] text-gray-600">Members</p>
@@ -25,7 +25,7 @@ function Webinfo() {
                         </div>
 
                         <div className="flex items-start space-x-3">
-                            <img src="./src/assets/Icons/Icon 5.png" alt="Icon 2" className="w-6 sm:w-[32px] mt-2" />
+                            <img src="/Icons/Icon 5.png" alt="Icon 2" className="w-6 sm:w-[32px] mt-2" />
                             <div>
                                 <p className="text-base sm:text-[19.49px] leading-5 sm:leading-[25px] font-bold">46,328</p>
                                 <p className="text-xs sm:text-[11px] leading-4 sm:leading-[16px] text-gray-600">Clubs</p>
@@ -33,7 +33,7 @@ function Webinfo() {
                         </div>
 
                         <div className="flex items-start space-x-3">
-                            <img src="./src/assets/Icons/Icon (7).png" alt="Icon 3" className="w-6 sm:w-[32px] mt-2" />
+                            <img src="/Icons/Icon (7).png" alt="Icon 3" className="w-6 sm:w-[32px] mt-2" />
                             <div>
                                 <p className="text-base sm:text-[19.49px] leading-5 sm:leading-[25px] font-bold">828,867</p>
                                 <p className="text-xs sm:text-[11px] leading-4 sm:leading-[16px] text-gray-600">Event Bookings</p>
@@ -41,7 +41,7 @@ function Webinfo() {
                         </div>
 
                         <div className="flex items-start space-x-3">
-                            <img src="./src/assets/Icons/Icon (6).png" alt="Icon 4" className="w-6 sm:w-[32px] mt-2" />
+                            <img src="/Icons/Icon (6).png" alt="Icon 4" className="w-6 sm:w-[32px] mt-2" />
                             <div>
                                 <p className="text-base sm:text-[19.49px] leading-5 sm:leading-[25px] font-bold">1,926,436</p>
                                 <p className="text-xs sm:text-[11px] leading-4 sm:leading-[16px] text-gray-600">Payments</p>
